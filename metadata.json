@@ -1,0 +1,6 @@
+{
+  "name": "Rooppur NPP Reactor Shop Digital Shift Log & Surveillance System",
+  "description": "Nuclear-grade operational logging, surveillance test matrix tracking, and shift handover system for Rooppur Nuclear Power Plant (RNPP) Unit 1 & 2 VVER-1200 Reactor Shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --safety-orange: #ea580c;
+    --industrial-black: #141414;
+    --grid-border: #d1d5db;
+    --status-amber-bg: #fef3c7;
+    --status-amber-text: #92400e;
+    --status-orange-bg: #ffedd5;
+    --status-orange-text: #9a3412;
+    --status-blue-bg: #dbeafe;
+    --status-blue-text: #1e40af;
+    --status-emerald-bg: #d1fae5;
+    --status-emerald-text: #065f46;
+    --status-red-bg: #fee2e2;
+    --status-red-text: #991b1b;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #141414;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+}
+
+.kks-mono {
+  font-family: "JetBrains Mono", "Courier New", Courier, monospace;
+}
+
+.border-thick {
+  border-width: 2px;
+}
+
+.data-grid-row:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.data-grid-row:hover {
+  background-color: #f1f5f9;
+}
+
+/* Status left-border styles for nuclear log table rows */
+.status-switching {
+  border-left: 4px solid #f59e0b;
+}
+
+.status-maintenance {
+  border-left: 4px solid #ea580c;
+}
+
+.status-surveillance {
+  border-left: 4px solid #3b82f6;
+}
+
+.status-sampling {
+  border-left: 4px solid #10b981;
+}
+
+.status-readings {
+  border-left: 4px solid #64748b;
+}
+
+.status-anomaly {
+  border-left: 4px solid #ef4444;
+  background-color: #fef2f2 !important;
+}
+
+/* Custom Scrollbar for dense data grids */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

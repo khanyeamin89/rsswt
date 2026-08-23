@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: rsswt
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        value: postgresql://neondb_owner:npg_vDZPFVJSk07Y@ep-empty-heart-axmqd708-pooler.c-4.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
